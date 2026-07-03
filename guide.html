@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新HP 撮影ガイド＆参考画像｜快眠館 乙女屋</title>
+<style>
+  :root {
+    --teal: #1a8784;
+    --teal-light: #e8f4f3;
+    --teal-dark: #156b69;
+    --ink: #1f2937;
+    --gray: #6b7280;
+    --line: #e5e7eb;
+    --warn: #b45309;
+    --warn-bg: #fef3c7;
+    --red: #d9463e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    color: var(--ink);
+    margin: 0;
+    background: #f8fafa;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 16px 80px; }
+
+  header {
+    background: var(--teal);
+    color: #fff;
+    padding: 28px 16px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 6px; font-size: 24px; }
+  header p { margin: 0; font-size: 13px; opacity: .9; }
+
+  nav.toc {
+    position: sticky; top: 0; z-index: 10;
+    background: #fff;
+    border-bottom: 2px solid var(--teal);
+    padding: 8px 16px;
+    text-align: center;
+    font-size: 13px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  nav.toc a {
+    color: var(--teal);
+    text-decoration: none;
+    margin: 0 6px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    display: inline-block;
+  }
+  nav.toc a:hover { background: var(--teal-light); }
+
+  section.guide {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    margin: 20px 0;
+    overflow: hidden;
+  }
+  .guide-head {
+    background: var(--teal-light);
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  .guide-head h2 {
+    margin: 0; font-size: 18px; color: var(--teal-dark);
+  }
+  .guide-head p { margin: 4px 0 0; font-size: 13px; color: var(--gray); }
+  .guide-body { padding: 16px 20px; }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 12px 0;
+  }
+  @media (max-width: 600px) {
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px;
+    background: #fafbfc;
+  }
+  .card h3 {
+    margin: 0 0 6px; font-size: 14px; color: var(--teal-dark);
+    border-left: 3px solid var(--teal);
+    padding-left: 8px;
+  }
+  .card ul { margin: 0; padding-left: 18px; font-size: 13px; }
+  .card li { margin-bottom: 3px; }
+
+  table.settings {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin: 10px 0;
+  }
+  table.settings th, table.settings td {
+    border: 1px solid var(--line);
+    padding: 8px 10px;
+    text-align: left;
+  }
+  table.settings th {
+    background: var(--teal-light);
+    color: var(--teal-dark);
+    width: 28%;
+    font-weight: 600;
+  }
+  table.settings .highlight { color: var(--red); font-weight: 700; }
+
+  .gallery-item {
+    margin: 20px 0;
+    padding: 16px;
+    background: #fafbfc;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .gallery-item img {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 8px;
+  }
+  .gallery-item h3 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    color: var(--teal-dark);
+  }
+  .gallery-item .caption {
+    font-size: 13px;
+    color: var(--gray);
+    margin: 0;
+  }
+  .gallery-item .points {
+    margin: 8px 0 0;
+    padding: 8px 12px;
+    background: var(--warn-bg);
+    border-radius: 6px;
+    font-size: 12.5px;
+    color: var(--warn);
+  }
+
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 12px 0;
+  }
+  @media (max-width: 600px) {
+    .compare { grid-template-columns: 1fr; }
+  }
+  .compare .ok, .compare .ng {
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 13px;
+  }
+  .compare .ok {
+    background: #ecfdf5;
+    border: 1px solid #6ee7b7;
+  }
+  .compare .ng {
+    background: #fef2f2;
+    border: 1px solid #fca5a5;
+  }
+  .compare .ok strong { color: #047857; }
+  .compare .ng strong { color: #b91c1c; }
+
+  .callout {
+    background: var(--teal);
+    color: #fff;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+  .callout h2 { font-size: 16px; margin: 0 0 8px; }
+
+  .num-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px; height: 24px;
+    background: var(--teal);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+    margin-right: 6px;
+    flex-shrink: 0;
+  }
+
+  .step-list {
+    counter-reset: step;
+    list-style: none;
+    padding: 0;
+  }
+  .step-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+  .step-list li .num-circle { margin-top: 1px; }
+
+  footer { text-align: center; color: var(--gray); font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📷 新HP撮影ガイド＆参考画像集</h1>
+  <p>快眠館 乙女屋 ｜ プロカメラマン目線の撮影マニュアル ｜ iPad撮影対応</p>
+</header>
+
+<nav class="toc">
+  <a href="#ipad-settings">iPad設定</a>
+  <a href="#lighting">光の基本</a>
+  <a href="#composition">構図の基本</a>
+  <a href="#angles">撮影角度</a>
+  <a href="#gallery">参考画像ギャラリー</a>
+  <a href="#common-mistakes">よくある失敗</a>
+  <a href="#shooting-flow">撮影の流れ</a>
+</nav>
+
+<div class="wrap">
+
+  <!-- iPad Settings -->
+  <section class="guide" id="ipad-settings">
+    <div class="guide-head">
+      <h2>📱 iPad撮影の設定（撮影前に必ず確認）</h2>
+      <p>標準の「カメラ」アプリでOK。追加アプリ不要で十分綺麗に撮れます</p>
+    </div>
+    <div class="guide-body">
+      <table class="settings">
+        <tr>
+          <th>画質設定</th>
+          <td>設定 → カメラ → <strong>フォーマット「高効率」</strong>。互換性重視なら「JPEG」だが、高効率（HEIC）のままでも後で変換可能</td>
+        </tr>
+        <tr>
+          <th>解像度</th>
+          <td>設定 → カメラ → <strong>写真の撮影「HEIF 12MP（高品質）」</strong>を選択。<strong>「ビデオ撮画画質」は4K/60fps</strong>に（動画用）</td>
+        </tr>
+        <tr>
+          <th>グリッド</th>
+          <td class="highlight">設定 → カメラ → 「グリッド」をオン</td>
+        </tr>
+        <tr>
+          <th>スマートHDR</th>
+          <td>「オン」のまま。自動で明暗を補正してくれます</td>
+        </tr>
+        <tr>
+          <th>構図ロック</td>
+          <td class="highlight">撮影画面を長押しで「AE/AFロック」をオン。これが一番重要（後述）</td>
+        </tr>
+        <tr>
+          <th>露出調整</th>
+          <td>画面タップ後、太陽マークを上下にスライド。明るすぎたら下に、暗かったら上に</td>
+        </tr>
+        <tr>
+          <th>フラッシュ</th>
+          <td>基本「オフ」。店内が暗い場合のみ「自動」か、別途ライトを当てる</td>
+        </tr>
+        <tr>
+          <th>ポートレートモード</th>
+          <td>人物撮影のみ使用。背景がボケて雑念を消せる。商品写真には使わない</td>
+        </tr>
+      </table>
+
+      <div class="card" style="margin-top:14px;">
+        <h3>iPad特有の注意点</h3>
+        <ul>
+          <li>iPadは画面が大きいので構図が合わせやすい。逆に重さがあるので長時間の手持ちは疲れる → 重要な1枚は台や三脚に置いて撮る</li>
+          <li>スマホより「ブレやすい」。しっかり両手持ちか、壁・机に肘を置いて</li>
+          <li>スマホ（iPhone）があれば、人物の撮影や動画はスマホの方が扱いやすい。iPadは店内全景などの広角・固定撮影に向いている</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lighting -->
+  <section class="guide" id="lighting">
+    <div class="guide-head">
+      <h2>☀️ 光の基本ルール（これだけで80点の写真になる）</h2>
+      <p>光は写真の生命。プロとアマチュアの違いは「光への意識」です</p>
+    </div>
+    <div class="guide-body">
+      <div class="grid-2">
+        <div class="card">
+          <h3>理想の光</h3>
+          <ul>
+            <li>午前9〜11時の自然光（柔らかく暖かい）</li>
+            <li>窓からの自然光が斜めに入る状態</li>
+            <li>店内は照明を「全部つける」</li>
+            <li>商品は光が「正面〜斜め前」から当たる角度で</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>NGの光</h3>
+          <ul>
+            <li>逆光（窓を背にして撮る）→ 人物が真っ黒</li>
+            <li>直射日光がガンガン当たる場所 → コントラスト強すぎ</li>
+            <li>蛍光灯だけの薄暗い店内 → 色が青白く疲れた印象</li>
+            <li>夜間の人工灯のみ → ノイズが出る</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <h2>💡 プロの裏ワザ：窓の光を味方につける</h2>
+        <p>店内撮影で一番綺麗に撮れるのは「窓に背を向けて、商品や人物に光を当てる」角度です。逆に「窓を背にして撮る」は絶対NG。窓がある方向を意識して、被写体に光が前から当たるように立つ位置を変えてみてください。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Composition -->
+  <section class="guide" id="composition">
+    <div class="guide-head">
+      <h2>🖼 構図の基本（3つの定番パターン）</h2>
+      <p>グリッド（3分割線）を表示して、交点に被写体を置くのが黄金律</p>
+    </div>
+    <div class="guide-body">
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. 三分割構図（基本中の基本）</h3>
+          <ul>
+            <li>画面を縦横3等分した線の「交点」にメイン被写体を置く</li>
+            <li>人物なら「目線」を上の線に合わせる</li>
+            <li>商品なら「左上1/3」か「右下1/3」の交点に</li>
+            <li>風景・店内全景は「地平線を下1/3」に</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>2. 中央構図（商品写真用）</h3>
+          <ul>
+            <li>被写体をド真ん中に。商品単体の撮影に使う</li>
+            <li>背景は無地かシンプルに</li>
+            <li>上下左右に「余白」をたっぷり入れる</li>
+            <li>HPでトリミングしやすい</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>3. 対角線構図（奥行きを出す）</h3>
+          <ul>
+            <li>通路、棚、陳列を斜めから撮る</li>
+            <li>店内全景に使うと「広さ」が伝わる</li>
+            <li>布団セットのフラットレイアウトでも有効</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>4. クローズアップ構図（手元のディテール）</h3>
+          <ul>
+            <li>枕の縫い目、中材の粒、生地の質感</li>
+            <li>「職人感」を出すのに必須</li>
+            <li>画面いっぱいに広がるくらい近づく</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <h2>💡 余白を恐れない</h2>
+        <p>被写体が画面いっぱいだと「詰め込みすぎ」に見えます。上下左右に20〜30%の余白を入れると、HPで使う時のトリミング幅も確保できて一石二鳥。特にヒーロー画像は横長（16:9）で撮り、左右に空間を作るのがコツです。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Angles -->
+  <section class="guide" id="angles">
+    <div class="guide-head">
+      <h2>📐 撮影角度の基本（これで写真が劇的に変わる）</h2>
+      <p>「アングルの高さ」だけで写真の印象は8割変わります</p>
+    </div>
+    <div class="guide-body">
+      <table class="settings">
+        <tr>
+          <th>アイレベル（目の高さ）</th>
+          <td>人物・接客シーンに使用。相手の目線と同じ高さで撮ることで「親近感」が出る</td>
+        </tr>
+        <tr>
+          <th>胸〜腰の高さ</th>
+          <td>店内全景・陳列棚に使用。少し低い位置から見上げると「広さ」「立体感」が出る</td>
+        </tr>
+        <tr>
+          <th>上方45度（俯瞰）</th>
+          <td>布団セットの全体像、テーブル上の作業に使用。物の配置が一望できる</td>
+        </tr>
+        <tr>
+          <th>真正面（アイレベル）</th>
+          <td>商品単体のストレートな撮影。バックは無地かシンプル</td>
+        </tr>
+        <tr>
+          <th>斜め45度</th>
+          <td>建物外観、商品の立体感を出したい時に使用。正面だけより情報量が増える</td>
+        </tr>
+      </table>
+
+      <div class="card" style="margin-top:14px;">
+        <h3>プロの意識：角度は5パターン試す</h3>
+        <ul>
+          <li>「正面」「右斜め45度」「左斜め45度」「俯瞰」「真正面下から」の5パターン</li>
+          <li>同じ被写体を5アングルで撮る。後で選べるのが一番重要</li>
+          <li>「これだ」と思う1枚を選ぶのではなく、4〜5カット撮って比較するのがプロのやり方</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="guide" id="gallery">
+    <div class="guide-head">
+      <h2>🎨 参考画像ギャラリー（「こんな写真を目指して」）</h2>
+      <p>AIで生成したイメージ画像です。実際の乙女屋の雰囲気に合わせたイメージ参考としてご活用ください</p>
+    </div>
+    <div class="guide-body">
+
+      <div class="gallery-item">
+        <img src="images/store-exterior.png" alt="店外観の参考イメージ">
+        <h3>① 店外観（正面・斜め）</h3>
+        <p class="caption">晴れた朝の光、建物全体が入る広角。看板が読める角度。車や電線が入らない瞬間を狙う</p>
+        <div class="points">
+          <strong>ポイント:</strong> 道路の反対側から全体が入るように。正面＋斜め45度の2パターン必須。朝の9〜10時がベスト（順光・影が綺麗）
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/store-interior.png" alt="店内全景の参考イメージ">
+        <h3>② 店内全景（ヒーロー候補・最重要）</h3>
+        <p class="caption">入口から見た全景。照明全点灯、窓からの自然光が入る状態。整理整頓された清潔感</p>
+        <div class="points">
+          <strong>ポイント:</strong> 胸〜腰の高さで撮ると広さが出る。照明は全点灯。棚の前の「段ボール・私物」は必ず片付ける。これがトップページの主役になります
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/pillow-counseling.png" alt="接客シーンの参考イメージ">
+        <h3>③ 接客・カウンセリング</h3>
+        <p class="caption">アイレベルで横から。カルテ記入、測定、フィッティングなど工程ごとに撮る</p>
+        <div class="points">
+          <strong>ポイント:</strong> 撮る側は座った状態で目線を合わせる。人物は「横顔」か「後ろ姿」でもOK（掲載許可の負担が少ない）。手元にフォーカスすると「職人感」が出る
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/pillow-product.png" alt="オーダー枕の参考イメージ">
+        <h3>④ オーダー枕（商品単体）</h3>
+        <p class="caption">無地背景で正面から。柔らかな影。生地の質感が分かる距離感</p>
+        <div class="points">
+          <strong>ポイント:</strong> 背景は白壁か薄いグレーの壁。直射日光ではなく、窓の近くの柔らかい光で。真正面＋斜め上から、の2パターン。余白をたっぷり
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/futon-rental-set.png" alt="布団レンタルセットの参考イメージ">
+        <h3>⑤ 布団レンタル7点セット（★★最優先）</h3>
+        <p class="caption">全アイテムをきれいに並べた俯瞰写真。清潔感が命</p>
+        <div class="points">
+          <strong>ポイント:</strong> 白いシーツか明るい和室の床にアイテムを配置。上から45度で全体が入るように。畳んで積んだ「清潔感カット」も忘れずに。今いちばん実写が足りない＝ここを撮るだけでHPの信頼度が跳ね上がります
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/mattress-try.png" alt="マットレス試し寝の参考イメージ">
+        <h3>⑥ マットレス試し寝</h3>
+        <p class="caption">横向き寝の自然な姿。手が頬の近くにあるとリラックス感</p>
+        <div class="points">
+          <strong>ポイント:</strong> 横向き寝の方が「寝具を選んでいる感」が出る。斜めから撮る。人物の顔が不要なら後頭部で。マットレスの凹凸を指で押しているカットも1枚
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Common Mistakes -->
+  <section class="guide" id="common-mistakes">
+    <div class="guide-head">
+      <h2>⚠️ よくある失敗と改善策</h2>
+      <p>プロカメラマンが現場で一番よく見る「これだけ気をつければ」のリスト</p>
+    </div>
+    <div class="guide-body">
+
+      <div class="compare">
+        <div class="ng">
+          <strong>NG：逆光で撮る</strong>
+          <p>窓を背にして撮ると人物が真っ黒。店内が暗く見える。</p>
+        </div>
+        <div class="ok">
+          <strong>OK：窓に向かって撮る</strong>
+          <p>窓の光を被写体の正面から当てる。明るく綺麗に撮れる。</p>
+        </div>
+      </div>
+
+      <div class="compare">
+        <div class="ng">
+          <strong>NG：片手でブレる</strong>
+          <p>iPadは重いので片手持ちだとブレやすい。拡大すると目立つ。</p>
+        </div>
+        <div class="ok">
+          <strong>OK：両手持ち＋肘を固定</strong>
+          <p>両手で抱える。壁や机に肘を置く。重要な1枚は台に置く。</p>
+        </div>
+      </div>
+
+      <div class="compare">
+        <div class="ng">
+          <strong>NG：ズームして撮る</strong>
+          <p>ピンチズーム（デジタルズーム）は画質が落ちる。</p>
+        </div>
+        <div class="ok">
+          <strong>OK：足で近づく</strong>
+          <p>ズームせず、自分が歩いて近づく。クローズアップも物理的に。</p>
+        </div>
+      </div>
+
+      <div class="compare">
+        <div class="ng">
+          <strong>NG：生活感が入る</strong>
+          <p>段ボール、私物、ゴミ箱、在庫が画面に入っている。</p>
+        </div>
+        <div class="ok">
+          <strong>OK：一歩引いて確認</strong>
+          <p>撮る前に画面の四隅をチェック。不要なものがあれば片付けてから。</p>
+        </div>
+      </div>
+
+      <div class="compare">
+        <div class="ng">
+          <strong>NG：1枚しか撮らない</strong>
+          <p>「これでいいや」の1枚は後で見るとブレてたり構図がズレてる。</p>
+        </div>
+        <div class="ok">
+          <strong>OK：同じシーンで4〜5枚</strong>
+          <p>角度・露出を少し変えて複数枚。後で選ぶのがプロのやり方。</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <h2>💡 「AE/AFロック」を使う</h2>
+        <p>iPadで一番効果的なテクニック。画面の被写体を長押し（1秒）すると「AE/AFロック」と表示されます。これでピントと明るさが固定されるので、ブレや明暗のブレを防げます。人物を撮る時、商品を撮る時、必ずこの「長押し」を習慣にしてください。これだけで写真の質が劇的に上がります。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shooting Flow -->
+  <section class="guide" id="shooting-flow">
+    <div class="guide-head">
+      <h2>📋 撮影当日の流れ（所要時間：約2時間）</h2>
+      <p>プロの撮影現場と同じ順序で回れば効率的</p>
+    </div>
+    <div class="guide-body">
+      <ol class="step-list">
+        <li><span class="num-circle">1</span><span><strong>準備（15分）</strong>：店内照明全点灯、陳列を整える、段ボール・私物を片付ける。iPadの設定確認（グリッド・高画質）</span></li>
+        <li><span class="num-circle">2</span><span><strong>外観（10分）</strong>：晴れていれば真っ先に。正面・斜め・看板アップの3カット</span></li>
+        <li><span class="num-circle">3</span><span><strong>店内全景（15分）</strong>：入口から、各売り場から。胸の高さで広角</span></li>
+        <li><span class="num-circle">4</span><span><strong>商品単体（20分）</strong>：枕単体、中材6種、マットレス。無地背景で真正面</span></li>
+        <li><span class="num-circle">5</span><span><strong>接客・カウンセリング（20分）</strong>：ご家族かスタッフに協力してもらう。カルテ→測定→フィッティング→手元</span></li>
+        <li><span class="num-circle">6</span><span><strong>布団レンタル（15分）</strong>：7点セットを並べる→俯瞰→畳んだ姿。ここを一番力を入れて</span></li>
+        <li><span class="num-circle">7</span><span><strong>店主ポートレート（10分）</strong>：明るい窓近くで。胸から上、明るい表情</span></li>
+        <li><span class="num-circle">8</span><span><strong>動画（15分）</strong>：枕づくり→店内ウォークスルー→マットレス。両手持ちでゆっくり</span></li>
+        <li><span class="num-circle">9</span><span><strong>確認（5分）</strong>：写真アプリで全体をパラパラ見る。ブレてたら撮り直し</span></li>
+      </ol>
+
+      <div class="callout">
+        <h2>⭐ 撮影後の流れ</h2>
+        <p>撮ったデータを各番号フォルダに入れたら、マリアに「撮影データ入れたよ」と一言ください。選定・トリミング・圧縮・HPへの差し替えまで全部やります。迷ったら全部入れて大丈夫です。余分な写真はこっちで間引きます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Priority -->
+  <section class="guide">
+    <div class="guide-head">
+      <h2>🏆 優先順位（時間が足りない時はここから）</h2>
+      <p>全部撮れなくても、これだけ押さえればHPは劇的に良くなる</p>
+    </div>
+    <div class="guide-body">
+      <ol class="step-list">
+        <li><span class="num-circle" style="background:#d9463e;">1</span><span><strong>布団レンタル7点セット</strong>：今いちばん実写が足りない。これが撮れればLPもHPも信頼感が倍増</span></li>
+        <li><span class="num-circle" style="background:#d9463e;">2</span><span><strong>店内全景</strong>：トップページのヒーロー候補。これ1枚でHPの印象が決まる</span></li>
+        <li><span class="num-circle" style="background:#1a8784;">3</span><span><strong>接客・カウンセリング一式</strong>：10年前の写真を使っている部分の差し替え。鮮度が変わる</span></li>
+        <li><span class="num-circle" style="background:#1a8784;">4</span><span><strong>店外観</strong>：実店舗の安心感を伝える。晴れた午前がベスト</span></li>
+        <li><span class="num-circle" style="background:#1a8784;">5</span><span><strong>店主ポートレート</strong>：使い回せる万能の1枚。できれば写真上手な人に頼む価値あり</span></li>
+      </ol>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  作成者：マリア（Maria）COO ｜ 快眠館 乙女屋 ｜ 2026-07-02<br>
+  保存先：~/Desktop/新HP撮影データ/撮影ガイド&参考画像.html<br>
+  参考画像はAI生成のイメージです。実際の撮影時の目安としてご活用ください
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新HP 撮影リスト｜快眠館 乙女屋</title>
+<style>
+  :root {
+    --teal: #1a8784;
+    --teal-light: #e8f4f3;
+    --ink: #1f2937;
+    --gray: #6b7280;
+    --line: #e5e7eb;
+    --warn: #b45309;
+    --warn-bg: #fef3c7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    color: var(--ink);
+    margin: 0;
+    background: #f8fafa;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 800px; margin: 0 auto; padding: 20px 16px 80px; }
+  header {
+    background: var(--teal);
+    color: #fff;
+    padding: 28px 16px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 6px; font-size: 22px; }
+  header p { margin: 0; font-size: 13px; opacity: .9; }
+  .progress {
+    position: sticky; top: 0; z-index: 10;
+    background: #fff; border-bottom: 2px solid var(--teal);
+    padding: 10px 16px; text-align: center;
+    font-weight: 700; color: var(--teal); font-size: 14px;
+  }
+  .rules {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 20px; margin: 20px 0;
+  }
+  .rules h2 { font-size: 16px; color: var(--teal); margin: 0 0 10px; }
+  .rules ol { margin: 0; padding-left: 20px; font-size: 14px; }
+  .rules li { margin-bottom: 4px; }
+  section.cat {
+    background: #fff; border: 1px solid var(--line); border-radius: 10px;
+    margin: 16px 0; overflow: hidden;
+  }
+  .cat-head {
+    background: var(--teal-light); padding: 12px 16px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .cat-head h2 { margin: 0; font-size: 16px; color: var(--teal); }
+  .cat-head .count { font-size: 12px; color: var(--gray); }
+  .shot {
+    display: flex; gap: 12px; padding: 12px 16px;
+    border-top: 1px solid var(--line); align-items: flex-start;
+  }
+  .shot input[type=checkbox] {
+    width: 22px; height: 22px; margin-top: 3px; flex-shrink: 0;
+    accent-color: var(--teal);
+  }
+  .shot.done .txt { opacity: .45; text-decoration: line-through; }
+  .shot .txt { font-size: 14px; }
+  .shot .name { font-weight: 700; }
+  .badge {
+    display: inline-block; font-size: 11px; font-weight: 700;
+    border-radius: 999px; padding: 1px 8px; margin-right: 6px;
+    vertical-align: 1px;
+  }
+  .must { background: var(--teal); color: #fff; }
+  .top-must { background: #d9463e; color: #fff; }
+  .opt { background: var(--line); color: var(--gray); }
+  .vertical { background: var(--warn-bg); color: var(--warn); }
+  .use { color: var(--gray); font-size: 12.5px; display: block; }
+  .tip {
+    margin: 0; padding: 10px 16px; background: var(--warn-bg);
+    color: var(--warn); font-size: 13px; border-top: 1px solid var(--line);
+  }
+  .proposal {
+    background: #fff; border: 2px solid var(--teal); border-radius: 10px;
+    padding: 16px 20px; margin: 24px 0;
+  }
+  .proposal h2 { font-size: 16px; color: var(--teal); margin: 0 0 10px; }
+  .proposal ol, .proposal ul { font-size: 14px; padding-left: 20px; margin: 8px 0; }
+  .flow {
+    background: var(--teal); color: #fff; border-radius: 10px;
+    padding: 16px 20px; margin: 24px 0; font-size: 14px;
+  }
+  .flow h2 { font-size: 16px; margin: 0 0 8px; }
+  .flow ol { margin: 0; padding-left: 20px; }
+  footer { text-align: center; color: var(--gray); font-size: 12px; margin-top: 30px; }
+  @media print {
+    .progress { position: static; }
+    body { background: #fff; }
+    section.cat { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📷 新HP 撮影リスト</h1>
+  <p>快眠館 乙女屋 ｜ 2026-07-02 マリア作成 ｜ 写真37枚（★必須19）＋動画3本</p>
+</header>
+
+<div class="progress" id="progress">チェック 0 / 40</div>
+
+<div class="wrap">
+
+  <div class="rules">
+    <h2>📋 撮影前の共通ルール（これだけ守ればOK）</h2>
+    <ol>
+      <li><b>基本はスマホ横持ち（横長）</b>。「縦」の指定があるものだけ縦持ち</li>
+      <li><b>日中・明るい時間帯</b>に。店内は照明を全部つける</li>
+      <li>画角に段ボール・私物など<b>生活感が入らないよう</b>一歩引いて確認</li>
+      <li>同じシーンで<b>3〜4カット</b>撮る（あとで選べるのが一番大事）</li>
+      <li>スマホは<b>最高画質設定</b>、動画は4Kで</li>
+      <li>人が写る場合は<b>掲載許可</b>を一言（後ろ姿・手元でもOK）</li>
+    </ol>
+  </div>
+
+  <section class="cat">
+    <div class="cat-head"><h2>01 店外観</h2><span class="count">3枚・全部必須</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">正面全景</span>（道路の反対側から建物全体・横）<span class="use">→ トップ／店舗情報。開店直後の晴れた午前がベスト。車・電線が被らない瞬間を</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">斜め45度</span>（建物の立体感が出る角度・横）<span class="use">→ 乙女屋についてセクション</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">看板・入口まわりのアップ</span>（横）<span class="use">→ アクセス案内</span></span></label>
+  </section>
+
+  <section class="cat">
+    <div class="cat-head"><h2>02 店内</h2><span class="count">5枚</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">入口から見た店内全景</span>（横）<span class="use">→ <b>トップのヒーロー候補・最重要</b></span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">枕売り場</span>（陳列がきれいに見える角度・横）<span class="use">→ トップ／オーダー枕ページ</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">マットレス・ベッド展示コーナー</span>（横）<span class="use">→ マットレスページ</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">布団・寝具売り場</span>（横）<span class="use">→ トップ商品カード</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">ご相談カウンター・カルテを書く席</span>（横）<span class="use">→ お問い合わせ付近</span></span></label>
+    <p class="tip">💡 撮影前に陳列をちょっと整えるだけで見栄えが大きく変わります</p>
+  </section>
+
+  <section class="cat">
+    <div class="cat-head"><h2>03 接客・カウンセリング</h2><span class="count">6枚 ※人物はご家族・スタッフ・許可を得たお客様で</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">カウンセリング</span>（まくらカルテ記入中・横）<span class="use">→ オーダー枕・工程01</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">ピロースケールでの測定シーン</span>（横）<span class="use">→ オーダー枕・工程02</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">フィッティング</span>（試し寝＋高さ確認・横）<span class="use">→ <b>オーダー枕ページのヒーロー</b>・工程03</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">枕の高さ調整をする手元アップ</span>（横）<span class="use">→ 工程05。「職人感」が出る一枚</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">笑顔での接客</span>（少し引きの画・横）<span class="use">→ トップ「乙女屋について」</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">完成した枕のお渡しシーン</span>（横）<span class="use">→ 工程04</span></span></label>
+    <p class="tip">💡 今は10年近く前の写真を使用中。ここの撮り直しがサイト全体の鮮度を決めます</p>
+  </section>
+
+  <section class="cat">
+    <div class="cat-head"><h2>04 オーダー枕</h2><span class="count">6枚</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">完成したオーダー枕の単体</span>（明るい無地背景で・横）<span class="use">→ 商品カード／比較カード</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">選べる中材6種類を並べた図</span>（横）<span class="use">→ 「選べる寝心地は6種類」の根拠写真</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">中材を注ぎ足す手元</span>（横）<span class="use">→ 工程／SNS</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">まくらカルテ（v4）のアップ</span>（横）<span class="use">→ 工程01・信頼感</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">計測器（ピロースケール）のアップ</span>（横）<span class="use">→ 特徴セクション</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">枕の陳列棚</span>（種類の豊富さ・横）<span class="use">→ トップ商品カード</span></span></label>
+  </section>
+
+  <section class="cat">
+    <div class="cat-head"><h2>05 マットレス</h2><span class="count">5枚</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">マットレス展示の全景</span>（横）<span class="use">→ マットレスページのヒーロー候補</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">試し寝シーン</span>（横向き寝だとなお良い・横）<span class="use">→ 「寝て選ぶが正解」セクション</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">商品単体</span>（&Free SA・三つ折りの状態・横）<span class="use">→ ラインナップ（今はメーカー画像）</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">凹凸ウレタンの接写</span>（手で押しているとなお良い・横）<span class="use">→ 「点で支える」セクション</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">ベッドフレーム＋マットレスのセット</span>（横）<span class="use">→ ベッドタイプ紹介</span></span></label>
+  </section>
+
+  <section class="cat">
+    <div class="cat-head"><h2>06 布団レンタル</h2><span class="count">5枚 ⚠️今いちばん実写が足りない</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge top-must">★★最優先</span><span class="name">7点セット一式をきれいに並べた図</span>（羽毛掛布団・マットレス・毛布・枕・カバー2・シーツ・横）<span class="use">→ レンタルページ＆LPの主役。白いシーツの上か明るい和室で</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">セットを畳んで積んだ「清潔感」カット</span>（横）<span class="use">→ 品質管理セクション</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">配達シーン</span>（車に積み込み or お届け・横）<span class="use">→ 配達エリア紹介</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">羽毛布団のふかふか感アップ</span>（横）<span class="use">→ ヒーロー候補</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">梱包・準備の風景</span>（横）<span class="use">→ 安心感の演出</span></span></label>
+    <p class="tip">💡 現在はイメージ写真中心。実物のセット写真に替えると信頼感が段違いです</p>
+  </section>
+
+  <section class="cat">
+    <div class="cat-head"><h2>07 丸洗い・リフォーム</h2><span class="count">3枚</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="name">羽毛布団を診断している様子</span>（タグや中身を見る手元・横）<span class="use">→ 各種サービスページ</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">ビフォー</span>（ぺたんこになった羽毛布団・横）<span class="use">→ リフォーム説明</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">アフター</span>（ふっくら仕上がり・納品時に撮影・横）<span class="use">→ リフォーム説明</span></span></label>
+  </section>
+
+  <section class="cat">
+    <div class="cat-head"><h2>08 スタッフ・店主</h2><span class="count">3枚</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge must">★必須</span><span class="badge vertical">縦</span><span class="name">トシヤさんのプロフィール写真</span>（胸から上・明るい表情）<span class="use">→ 店主紹介・取材・SNSに使い回せる万能の一枚。<b>プロか写真上手な人に頼む価値あり</b></span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">店頭での自然な立ち姿</span>（枕を持って・横）<span class="use">→ 乙女屋について</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">あると◎</span><span class="name">作業中の後ろ姿 or 手元</span>（横）<span class="use">→ ストーリー演出</span></span></label>
+  </section>
+
+  <section class="cat">
+    <div class="cat-head"><h2>09 動画（任意・あると一段上のHPに）</h2><span class="count">3本</span></div>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">おすすめ①</span><span class="name">枕づくりの流れ</span>（カルテ→測定→調整→試し寝／30〜60秒・横4K）<span class="use">→ トップのヒーロー背景 or 紹介動画</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">おすすめ②</span><span class="name">店内ウォークスルー</span>（入口→売り場をゆっくり歩く／15〜30秒・横）<span class="use">→ トップ／SNSリール兼用</span></span></label>
+    <label class="shot"><input type="checkbox"><span class="txt"><span class="badge opt">おすすめ③</span><span class="name">マットレスに手を押し込んで戻る様子</span>（10秒・横）<span class="use">→ マットレスページ／リール</span></span></label>
+    <p class="tip">💡 手ブレ注意。胸の前で両手持ち＋ゆっくり歩くだけでかなり見られる映像になります</p>
+  </section>
+
+  <div class="proposal">
+    <h2>🎨 トップページの写真構成（マリアの提案）</h2>
+    <ol>
+      <li><b>ヒーロー（最上部）</b> → 「02 店内全景」または「03 フィッティング」の一番良い1枚。スライダーより<b>最高の1枚＋動画</b>が今風で表示も速い</li>
+      <li><b>ヒーロー直下の横長バナー</b> → 「01 店外観」（奥州市に実店舗がある安心感）</li>
+      <li><b>乙女屋についてセクション</b> → 「03 笑顔の接客」＋「08 店主の立ち姿」</li>
+      <li><b>3つの約束セクション</b> → 「03 試し寝」</li>
+    </ol>
+    <p style="font-size:14px;margin:8px 0 0">トップに使うのは<b>4〜5枚</b>。残りは各商品ページへ。動画①が撮れたらヒーロー背景に敷く演出もご提案できます。</p>
+  </div>
+
+  <div class="flow">
+    <h2>📤 撮影後の流れ</h2>
+    <ol>
+      <li>撮ったデータを各番号フォルダへ（ファイル名そのまま・HEIC/JPG/MOV何でもOK。迷ったら 00_その他）</li>
+      <li>マリアに「撮影データ入れたよ」と一言 → 選定・トリミング・圧縮・差し替えまでやります</li>
+      <li>差し替え後にプレビューで一緒に確認</li>
+    </ol>
+    <p style="margin:10px 0 0">⭐ 優先順位に迷ったら: <b>⑥レンタル7点セット → ③接客一式 → ①外観 → ⑧プロフィール</b></p>
+  </div>
+
+  <footer>保存先: ~/Desktop/新HP撮影データ/ ｜ チェック状態はこのブラウザに自動保存されます</footer>
+</div>
+
+<script>
+  const boxes = document.querySelectorAll('.shot input[type=checkbox]');
+  const KEY = 'otomeya-shooting-list';
+  const saved = JSON.parse(localStorage.getItem(KEY) || '[]');
+  boxes.forEach((b, i) => {
+    if (saved[i]) { b.checked = true; b.closest('.shot').classList.add('done'); }
+    b.addEventListener('change', () => {
+      b.closest('.shot').classList.toggle('done', b.checked);
+      localStorage.setItem(KEY, JSON.stringify([...boxes].map(x => x.checked)));
+      update();
+    });
+  });
+  function update() {
+    const done = [...boxes].filter(x => x.checked).length;
+    document.getElementById('progress').textContent = `チェック ${done} / ${boxes.length}`;
+  }
+  update();
+</script>
+</body>
+</html>
